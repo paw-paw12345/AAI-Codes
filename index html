@@ -1,0 +1,17 @@
+<!DocType html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1>Login</h1>
+    <form action="">
+        <h1>Login</h1>
+        <input type="Email"placeholder="Email"><br>
+        <input type="Password"placeholder="Password"><br>
+        <input type="Submit"placeholder="Password"><br>
+    </body>
+</html>
